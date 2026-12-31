@@ -16,16 +16,12 @@ MODEL = "claude-haiku-4-5"
 def ask_claude(user_text, instruction):
     prompt = f"""
     You are a text processing assistant.
-    
     Here is the user's text:
-    
     --- START OF TEXT ---
     {user_text}
     --- END OF TEXT ---
-    
     The user wants:
     {instruction}
-    
     Now perform the instruction based on the provided text.
     """
 
